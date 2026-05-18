@@ -1,0 +1,38 @@
+<html>
+<head>
+    <title>Hypixel Tracker Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/gh/iamashruu/cursorly.js@latest/dist/cursorly.min.js"></script>
+    <script src="home.js" defer></script>
+</head>
+
+<body>
+    <nav id="nav">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="matchmaking.html">Looking for Team</a></li>
+        </ul>
+    </nav>
+
+    <h1>Welcome to Hypixel Tracker!</h1>
+
+    <form id="playerSearch" name="playerSearch" onsubmit="searchPlayer(); return false;">
+        <label for="playerName">Player Name: </label>
+        <input type="text" id="playerName" name="playerName" placeholder="ex. Pentiment, poptartsfan" maxlength="16" required>
+        <button class="button-19" role="button">Search</button>
+
+    </form>
+
+    <div id="playerCard" style="display: none;">
+        <div id="cardStats">
+            <h2><strong>Username:</strong> <span id="resultUser"></span></h2>
+            <h2><strong>Rank:</strong> <span id="resultRank"></span></h2>
+            <h2><strong>Level:</strong> <span id="resultLevel"></span></h2>
+        </div>
+
+        <img id="resultSkin" src="" style="display: none; height: 200px; width: auto;" />
+    </div>
+
+</body>
+</html>

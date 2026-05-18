@@ -1,0 +1,35 @@
+<html>
+<head>
+    <title>Hypixel Tracker LFT</title>
+    <script src="matchmaking.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/gh/iamashruu/cursorly.js@latest/dist/cursorly.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="nav">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="matchmaking.html">Looking for Team</a></li>
+        </ul>
+    </nav>
+
+    <h1>Let's look for a team!</h1>
+    <!--needs an onsubmit later-->
+    <form id="playerList" name="playerList" onsubmit="createPlayer(); return false;">
+        <label for="playerName">Username: </label>
+        <input type="text" id="playerName" name="playerName" placeholder="ex. Pentiment, poptartsfan" maxlength="16" required>
+        <br>
+        <br>
+        <label for="comment">Comment: </label>
+        <input type="text" id="comment" name="comment" size="60">
+        <br>
+        <button class="button-19" role="button">Submit</button>
+    </form>
+
+
+</body>
+
+
+</html>

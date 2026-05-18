@@ -1,0 +1,43 @@
+<html>
+
+<head>
+    <title>Hypixel Tracker About</title>
+    <script src="https://cdn.jsdelivr.net/gh/iamashruu/cursorly.js@latest/dist/cursorly.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav id="nav">
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="matchmaking.html">Looking for Team</a></li>
+        </ul>
+    </nav>
+
+    <h1>About</h1>
+    <p>Hypixel Tracker can be used to search up players on the Hypixel Minecraft network by username.
+        There is also a matchmaking system where you can look for teammates to queue up with.</p>
+
+    <h2>Home Page</h2>
+    <p>Search up any player who has played on the Hypixel server using their username.</p>
+
+    <h2>Looking for Team Page</h2>
+    <p>Submit your Minecraft username and a comment to look for other players to play with.</p>
+
+    <script>
+        const cursor = Cursorly.init({
+            cursor: 13
+        });
+
+        cursor.setEffect({
+            name: "trail",
+            color: "#6750ff",
+            density: 1,
+            size: [5, 5],
+            decay: .8,
+        });
+    </script>
+</body>
+
+</html>
